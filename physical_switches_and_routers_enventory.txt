@@ -1,0 +1,16 @@
+This are the physical routers and switches I was using to practice for my CCNA.
+Here is a short summary claude gave with their models, the year they came out.
+It's sorted from least ot most powerful.
+
+Switches (least to most powerful):
+
+3550, about 1999: older fixed-config switch with Layer 3 routing
+2960, about 2006: fixed-config Layer 2 access switch
+3750, about 2003: stackable Layer 3 switch, the most capable of the three
+
+Routers (least to most powerful):
+
+2501, about 1994: low-end fixed router, one of the earliest in this list
+2811, about 2002: larger modular router with more slots and throughput than the 1841
+1841, about 2004: small modular branch router
+4321, about 2016: ISR 4000 series, the newest and most capable here
