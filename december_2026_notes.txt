@@ -1,0 +1,152 @@
+Peace, I hope you are well. Class is about to start with Ricahrd at 6:00 PM EST
+I'm getting use to using Github to create and save all my notes and I am getting ready for clas.
+
+Folder and files 
+primary groups
+innode
+mode
+
+umask(user mask)
+a special variable that takes away permissions on new files and directories immediately after they are created. 0 2 2 is the default which leaves the user alone but limits the group and the other.
+
+Read = Allows a user to open and read the contents of a file 
+
+
+Write = Allows a user to open, read, and edit the contents of a file.
+
+Execute = Allows a user to execute the file in memory (if it is a program file or script)
+
+421 421 421 
+rwx rwx rwx
+user group other
+
+1   1   1 = Everyone can execute 
+2   2   2 = Everyone can write 
+3   3   3 = Everyone can write and execute
+4   4   4 = Everyone can read 
+5   5   5 = Everyone can read and execute
+6   6   6 = Everyone can read and write
+7   7   7 = Everyone can do everything 
+
+
+permission owner group 
+
+
+
+Special permissions 
+
+SUID(Set User ID)
+SGID (Set Group ID)
+Sticky Bit
+
+ACL = Access Control List
+user group and other
+ACL basically helps you set permissions 
+
+
+
+
+
+/Finance/files
+
+
+
+
+
+$whoami
+
+
+$groupus 
+Show how many groups the user is in
+
+$touch
+This allows you to create a file 
+
+$chown
+(change owner)
+
+$chgrp
+(change group)
+
+$chmod
+(change mode)
+To change the permissions for a certain file or directory.
+
+$passwd
+Is used to change the password
+
+$sefacl -m u:bib:r-- aclfile
+Set file ACL
+
+$setfacl -b aclfile
+
+$ls -l aclfile 
+
+$getfacl
+Get file ACL
+
+$file /user/bin/* | more
+List all the files in the bin directory 
+
+$ls -lR
+list the files long and recursivly
+It lets you see the files insid the directories
+
+$chatter 
+change attribute
+
+$lsattr
+list attribute
+
+----------------------------------
+
+DOS AUTOEXEC.BAT
+
+IBM Portable Personal Computer Model 5155 Vintage
+
+IBM Big Blue 
+--------------
+Task for tonight
+
+4 - 7 
+4 - 8
+4 - 9 
+4 - 10
+4 - 11
+
+
+---------------------------
+
+Yeah, I'm going to need to watch a vidoe on umask, they kinda seem like
+wildcard/subnet mask in a sense, I got the basics of the permissions
+but with the umask part I'm a little lost 
+
+-----------------------------------------Alright I got done all the labs, I feel
+like I understand most of the concepts.
+
+But I'm going to have Claude Haiku 
+explain the rest of the stuff I don't 
+fully get, so it can be a bit easier.
+
+So everything below this is AI.
+
+1. SUID (Set User ID): A permission bit that makes a program run with its owner's user ID instead of the user who started it.
+
+2. SGID (Set Group ID): A permission bit that makes a program run with its owner's group ID. On a directory, new files inherit the directory's group.
+
+3. umask (user file-creation mask): A setting that removes permission bits from the defaults for files and directories you create.
+
+4. Sticky Bit: A directory permission that lets users delete or rename only the files they own, even if the directory is writable by everyone. /tmp uses it.
+
+5. getfacl (get file ACL): Shows the extended access control list on a file, which allows permissions for specific extra users or groups.
+
+6. setfacl (set file ACL): Adds, changes, or removes those extended access control entries.
+
+7. inode (index node): The data structure on disk that stores a file's metadata, such as owner, permissions, size, and where its data blocks are. The file's name is not stored there.
+
+8. chattr (change attributes): Sets low-level filesystem flags on a file, such as immutable (cannot be changed or deleted even by root) or append-only.
+
+9. lsattr (list attributes): Shows the low-level flags that chattr set on a file.
+
+10. Primary group: The main group a user belongs to, set in /etc/passwd. New files you create get this group by default. It has a GID (group ID).
+
