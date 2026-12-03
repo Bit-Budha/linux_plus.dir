@@ -1,0 +1,50 @@
+It is Wednesday, I think we are going over Linux Server Deployment.
+
+
+Chapter 5
+Linux Filesystem Managment
+
+Chatper 6
+Linux Server Deployment
+
+Vmware Invented Virtulization
+Braodcom bought VMware and removed the academies 
+
+Project 6-1 to 
+
+
+Most of tonight was spent setting up a Ubuntu 14 and 18 server, mine messed up so I had to get my teacher to help me.
+
+That was the hard part, we are about to go onto Chapter 10
+Printer Adminstraion?
+
+CUPS = Common Unix Printing Systems
+cupsd = CUPS Daemon
+
+print job
+print job id
+print queue 
+spooling = queuing 
+LPD = Line Printer Daemon
+
+/var/spool/cups
+ 
+$lp 
+$lpstat -t 
+$cupsaccept
+$cupsreject
+$cupsenable 
+$cupsdisable
+$lp -d printer1 /etc/inittab
+#lp -d printer1 /etc/hosts /etc/issue 
+$cancel printer1-1 printer1-2
+$cancel 
+$lpr
+$lpc
+$lpq
+$lprm
+$lpq
+
+$cat /var/spool/cups/d00001-001
+$lpr -#2 /etc/inittab
+
