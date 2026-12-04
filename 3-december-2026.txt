@@ -1,0 +1,229 @@
+Teacher: Richard Medel PC Professor Linux+
+
+Book:Cengage Networking Linux+ and LPIC-1 Guide to Linux Certification Fifth Edition Jason W.Eckert triOS College
+
+Chapter 5 Linux Filesystem Administration
+
+
+device file 
+/dev directory 
+
+
+
+
+/h=hardrive
+/s=SCSI, SAS, SATA, SSD
+
+/hd=hard drive
+/sd=SSD
+
+/hda = first hard disk drive
+/sda = first solid state hard drive
+/sda3 = first solid state drive parition 3
+
+/hdb = second hard disk drive
+/sdb = second solid state hard drive
+
+/hdb1 = second hard disk drive partition 1
+/sdb = second solid state hard drive parition 1
+
+tty = terminal telatype
+
+$mknod /dev/tty6 c 4 6
+Make block or charcter special file, this one
+rebuilds the tty6
+
+$lsblk
+list block devices
+
+$mkfs 
+build a linux filesystem 
+
+$df -Th
+report file system space usage
+
+$fdisk
+manipulate disk parition table
+
+$partprobe 
+
+$cfdisk
+display or manipulate a disk partition table 
+
+$swapoff 
+enable/disable devices and files for paging and swapping
+
+$parted
+GNU Parted, a partition manipulation program
+
+
+$pvcreate 
+
+$pvdisplay
+
+$vgcreate 
+
+$lvcreate
+
+$mke2fs
+create an ext2/ext3/ext4 file system
+
+$pvscan
+
+$vgscan
+
+$du 
+disk usaage, estimate file space usage
+
+
+$find /dev
+$du -s /dev
+$less /proc/devices
+
+$fdisk /dev/sda
+to start to edit paritions 
+
+
+
+All Filesystems have a inode, data blocks and superblock.
+
+
+
+/proc/devices 
+
+You can transfer files between differnt linux partitions 
+but you can't transfer files from a windows 10 and windows 11 parition
+
+btrfs = B-tree file System
+exFAT = Extended FAT filesystem
+ext2 = Second extended filesytem 
+ext3 = Third extneded filesystem 
+ext4 = Fourth extneded filesystem
+iso9660 = a filesystem from International Standards Organization, used to access CD and DVD data
+msdos,fat = It can use 12, 16 and 32 bit
+ntft = New Technology File System = Microsoft 
+reiserfs = Reiser filesystem 
+squashfs = Squash Filesystem = Used for embedded linux systems 
+udf = Universal disk format = used to write cd.rw and dvd-rw
+vfat = DOS FaT fielsysetm = addeed longer file naem suppror 
+vxfs = Vertical File System = large files and acl used on unix flavors
+xfs = X file system = high performance, used on IRIX Unix Systems
+zfs = zettabyte file system
+
+filesystem jouranling 
+
+root filesystem 
+/etc/fstab
+
+UUID = Universally Unique Identifier
+Used to identify the filesystem 
+
+
+PATA
+SATA
+SCSI = High End
+SAS = Serial Attahced Storage 
+
+Primary master (/dev/hda)
+Primary slave (/dev/hdb)
+Secondary master (/dev/hdc)
+Secondary slave (/dev/hdd)
+
+SCSI/SAS are mainly used for servers 
+
+NVMe = Non Volatile 
+/dev/nvmeo
+
+You can have 5 primary partitions on Windows 
+
+Virtualzation made duel booting less popular 
+
+Primary Partition
+Extended Partition 
+Multiple Logical Partitions
+
+parition track, sector and blocks 
+
+MBR = Master Boot Record
+MBR can't recongize 2TB+
+MBB = Master Boot Block
+GPT = GUID Partition Table
+
+Linux Swap Parition/Paging = 
+
+Microsoft uses pagefile.sys = Similar to linux swap 
+
+UEFI = Unified Extensible Firmware Interface 
+BIOS = Basic Input Output System
+
+LVM = Logical Volume Manager
+
+
+
+DAS = Direct Attached Storage 
+
+NAS = Network Attached Storage = Mainly for file level stoage 
+
+SAN = Stoage Area Networks 
+
+RAID = Redundant Array of Independent Disk
+
+Raid 1 = Mirroring, Identical Drive
+
+Raid 0 = No Fault Tolerence, 2-32 disk, disk stipping, no redundancy, for speed and gamers,64k chunk
+
+Raid 10 = Raid 0 + Raid 1 = 
+
+Raid 5 = 3-23 64 chunks disk stripping with parity, can lose one drive, bad if you lose 2
+
+
+Parity = Error Checking
+
+
+PVs = Physical Volumes 
+
+VGs = Volume Groups 
+
+Disk Quota
+Hard Quota 
+Soft Quota
+
+
+$mount
+mount a filesystem
+
+$umount
+unmount a filesystem
+
+
+-----------------
+Random Anecdotes
+
+Novell predates Microsoft 
+
+
+First computer that Rich worked on.
+compaq 1983 computer
+
+The first computer was 10mb
+
+
+Files on dos used to have a 8 charcter file name limit 
+8.3
+
+ibm 3090 maingrame, big lbue 
+
+We used to have to physically mount huge drives onto out comptuers, and the devices stayed
+
+-------------------------
+
+Labs I got to do tonight 
+
+5-1
+5-3
+5-4
+5-5
+5-6
+5-7
+
+
