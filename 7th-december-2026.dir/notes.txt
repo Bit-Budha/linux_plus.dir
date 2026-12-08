@@ -1,2 +1,56 @@
 PowerEdge r260
+Type 1 Hypervisor = Sits bare metal 
+Type 2 Hypervisor = Sits on top of the operating system
+KVM = Kernel Virtual Machine = Linxu Hypervisor
+QEMU = Quick Emulator
+thick provisioning = When you allocate all your space, like a normal hard drivd 
+thin provisioning = The provisioining shifts with the amount you ad
+
+DAS = Direct Attached Stoarge = Hard drive, usb stick, portable drive
+NAS = Network Attached Storage = File level storage
+SAN = Storage Area Network = 
+LUN = Logical Unit Numer =
+vmotion = 
+raid = 
+FC = Fibre Channel 
+HBA = Host Bus Adapter 
+WWN = World Wide Name
+ZFS = Zettabyte File System = For huge Linxu networks 
+BTRFS = B-Tree File System
+System rescue
+
+
+
+ZFS fixes
+Silent data corrption
+Bit rot 
+Disk firmware bugs
+Phantom writes
+Midsirected writes
+Driver and kernel buffer erroes
+Accidental driver overwrites 
+
+
+
+Fibre and Copper are the same speed
+
+Fibre, 1000 computers over 7 miles 
+Copper, only helps with individuals
+
+$zpool create datastorage4 raidz /deb/sdg /dev/sdh /dev/sdi
+
+
+-----------Labs to do---------
+6-2, 5. sdd should be sde at the end 
+6-3
+6-4
+6-5 
+
+
+
+
+---------Anecdotes-----------------
+Netapp Storage 
+Broadcom bought out vmware and stopped the academy
+
 
