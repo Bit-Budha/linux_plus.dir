@@ -46,8 +46,34 @@ $zpool create datastorage4 raidz /deb/sdg /dev/sdh /dev/sdi
 6-4
 6-5 
 
+----Commands from the labs---------
+lsblk = list block device
+df = report file system disk space usage
+poweroff = reboot, poweroff or halt the machine
+mkfs = build a Linux filesystem
+mdadm = manage MD devices aka Linux Software RAID
+umount = unmount file systems
+fdisk = manipulate disk parition table 
+zpool = configure ZFS storage pools
+dd = convert and copy a file
+
+$mdadm --detail /dev/md0
+
+$zpool list
+$zpool status data
+$zpool iostat -v data
 
 
+
+To set up ZFS
+
+
+a. apt-get update
+b. add-apt-repository main
+c. add-apt-repository restricted
+d. add-apt-repository universe
+e. add-apt-repository multiverse
+f. apt-get install zfsutils-linux
 
 ---------Anecdotes-----------------
 Netapp Storage 
