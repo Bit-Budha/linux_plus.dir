@@ -1,0 +1,65 @@
+Everybody does desktop stuff
+Once you have servers set up, there is still more to do.
+
+CUPS = Common Unix Printing System 
+
+CUPSd = Cups Daemon 
+lp command
+print job
+print queue 
+spooling
+DeSpooling
+sueiing 
+lpstat
+cupsaccept
+cups
+IPP = Internet Printing Protocol
+SystemD journal Daemon
+UID = User Identifier 
+GID = Group Identifier 
+GECOS = General Electric Comprhensive 
+
+---------root commands-------------
+
+$lpadmin =  Configure cups printers and classes 
+$lpoptions
+$lpstat
+$cupsdisable
+$mount
+$lpc
+$lpr
+$lprm
+$lpq
+$cancel = Cancel Jobs 
+$pwuconv = Hides shadow /etc/shadow directory 
+$pwconv = Shows /etc/shadow directory
+$pwunconv = creates password form passwd and shadow 
+$grpconv = creates gshadow from gorup
+$grpunconv = creates gorup from group and gshadow 
+
+$getent =   get entires from Name Service Switch Libraries 
+$useradd =  create a new user or update default user information
+$passwd =   change your password
+$usermod =  modify a user acocunt
+$chfn =     Change real user name and information
+$chage =    change user password expiry information
+$chsh =     change login shell
+$userdel =  delete a user account and related files  
+$groupadd = create a new group
+$jounralctl  
+$which
+$id
+
+----------extended commands----------
+/cat /etc/passwd
+$jounralctl _COMM=gdm --since "5:00:"
+$which crond
+$cat /etc/passed
+$cat /etc/shadow
+$ls -a /etc/skel
+$less /etc/login.defs
+
+-----------anecdontes-----------
+
+Event Viewer on Windows keeps all of the logs 
+
