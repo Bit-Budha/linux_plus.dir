@@ -1,0 +1,164 @@
+Compression 
+Compression ratios 
+
+compressed 52 percent = compression ratio ofr 48 percent 
+
+
+
+GNU Zip = Uses gzip
+xz
+zip
+bzip2
+lzma = Lempel-Ziv compression, uses xz
+
+
+If it ends with .z, it's a compressed file.
+.gz is GNU Zip
+.tar.gz and .tgz are tarballs
+
+
+SYSTEM BACKUP
+
+archives 
+
+tar = tap archive 
+
+Incremental backup = 
+
+Full backup = 
+
+MBR = 
+
+Brasero disc burning software 
+
+RPM = Red Hat Package Manager 
+DPM = Debian Package Manager 
+
+/ represents the root directory
+~ represents the home directory
+
+
+
+--------Root Commands--------
+$compress = compress and expand data
+#uncompress
+$zcat = show content of compressed file, 
+$zmore
+$zgrep
+$zless
+$gzip
+$gunzip = g unzip
+$xz = highest compression
+$xzcat
+$xzmore
+$xzless
+$xzgrep
+$unxz 
+$zip = uses PKZIP utility
+$bzip2 = Borrows-Wheller Block Sorting Huffman
+$bzcat
+$bunzip
+$sftp = secure file transfer protocol
+$tar = tape archieve utility
+$cpio = copy files to and from archives 
+$dump = ext2/3/4 filesystem backup
+$restore = restore file or file systems from backups made with dump
+$dd = convet and copy a file
+$wget = The non-interactive network downloader
+$rpm = Red Hat package manager
+$dpkg = debian package manager
+
+--------Extended Commands--------
+$xz -v -9 services 
+Super high percentage compression, I believe it's the most intense compression.
+
+$tar -cvf test1.tar /etc/samba
+Create an archive called test1.tar in the currecnt direcory that contains the etc/samba directory and it's contents 
+
+$tar -xvf test1.tar 
+To display the contents I think?
+
+$tar -xvf /root/test1.tar 
+To extract the contetns of test1.tar archive
+
+$ls -RF 
+To view the contents of test1.tar
+
+$ls -RF 
+To list all the the subdirecoties from the root directory and make the command line spaz out
+
+$cat /etc/dumpdates
+To view the dump dates 
+
+$rpm –qa | less
+View the RPM packages installed on your computer
+
+$rpm –q ncompress
+
+$rpm –qi ncompress
+
+$rpm –ql ncompress
+
+$ldd /usr/bin/compress
+
+$dnf search ncompress
+
+$dnf list available | grep ncompress
+
+$apt show ncompress
+To show more info about a program
+
+$dpkg -l | less
+To view all DPM packages on the computer
+
+$dpkg -l ncompress
+
+$apt-cache compress | grep ncompress 
+
+$dpkg -L ncompress 
+
+$dpkg -l ncompress
+
+
+
+
+
+--------flags/swtiches--------
+
+
+-v = verbose 
+
+--used with compress
+-c
+-f
+-r
+-v
+
+----common tape device files----
+/dev/st0
+/dev/st1
+/dev/ste
+/dev/nst0
+/dev/ht0
+/dev/nht0
+
+---------anecdotes---------
+
+Always make junk file you delete every 2 weeks to test 
+how good the backups are doing, but stuff inside the junk file
+
+Quantumn backup applicance tape  
+
+
+Alwys back a off site backup
+
+----
+
+11-1
+11-2
+11-3
+11-5
+11-6
+
+---------Questions--------
+What is the difference between .dump and .img and why is .img larger even if it comes form the same place. 
