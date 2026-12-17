@@ -1,0 +1,10 @@
+stdin = standard in
+stdout = standard out 
+stderr = standard error 
+| = pipe
+
+ls /etc/
+
+---------commands------
+$less
+$more
