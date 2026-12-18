@@ -52,4 +52,8 @@ chapter 13
 13-9
 13-10
 13-11
+--------------------------
 
+
+I just got this on my Fedora Vmware
+just making sure I can upate everything and it will work properly.
