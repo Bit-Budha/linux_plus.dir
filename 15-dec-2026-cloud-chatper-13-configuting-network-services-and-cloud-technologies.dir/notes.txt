@@ -1,0 +1,30 @@
+
+Saas = Software as a service = Microsoft 365
+Paas = Platform As A service = Web sercices, containers, kubernetes,devops
+Iaas = Infrastructure as a service = AWS, Azure, GCP?
+
+
+
+We can have our laptop as a VM?
+
+P2V = Physical to Virtual
+
+block storage 
+
+object storage
+
+BLOB = Binary Large Object Storage 
+
+er
+
+GIT = Global Information Tracking o
+
+------------commands-----------
+$docker
+
+
+
+------Anecdotes----
+vmware esxi = this is running a lot of counties and hospitals.
+
+Vmware vcenter converter Standalone 
