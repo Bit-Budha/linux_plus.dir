@@ -5,6 +5,51 @@ stderr = standard error
 
 ls /etc/
 
+Shell Variables 
+
+Enviroment Variables 
+
+User Defined Variables
+
+
+haspling or shebang = #
+
+
+&& and || consturctors 
+
+while construct 
+
+until contruct 
+
 ---------commands------
 $less
 $more
+$echo
+
+---labs to do-----
+7-1
+7-2
+7-3
+7-4
+7-5
+
+I also got to catch up on the labs from yesterday.
+
+
+
+
+-----------------------------------------------------
+chapter 13 
+
+13-1
+13-2
+13-3
+13-4
+13-5
+13-6
+13-7
+13-8
+13-9
+13-10
+13-11
+
