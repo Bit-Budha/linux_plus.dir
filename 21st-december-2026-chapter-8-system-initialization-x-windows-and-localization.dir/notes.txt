@@ -54,7 +54,11 @@ XFCE Desktop
 
 
 
-
+---------oudated-----------
+runlevel is deprecated
+restart is deprecated 
+upstart is deprecated
+telinit is deprecated 
 
 ---------------Commands----------
 
@@ -70,11 +74,19 @@ $telinit
 
 $systemctl = Control the systemd system and service manager 
 
-
-
 #ls /etc/rc5.d
 
 # /etc/init.d/cron restart 
+
+$journalctl = Print logs entries from the sysemd journal.
+
+$locale = get locale-specific information 
+
+$localectl = control the system locale and keybaord layout settins
+
+$timeatectl = control the system timea nd date
+
+ll /etc/localtime
 
 
 ---------------Anecdotes--------
