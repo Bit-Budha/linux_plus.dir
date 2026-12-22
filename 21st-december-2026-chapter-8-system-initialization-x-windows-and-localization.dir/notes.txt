@@ -1,0 +1,87 @@
+POST = Power On Self Test 
+
+MBR = Master Boot Record 
+
+GPT = GUID Parition Table
+
+UEFI BIOS = U
+
+daemon 
+
+Boot loader 
+
+GRUB = GRand Unifed Boot Loader
+
+initramfs 
+
+UUID = 
+
+GRUB2 = GRand Unifed Bootlaoder Version 2
+
+Linux Initialization
+UNIX SysV 
+SystemD
+
+runlelevels 
+0 = halt 
+1 = single User Mode
+2 = Multiuser Mode
+3 = Extended Multiuser Mode
+4 = Not Used
+5 = Graphical Mode
+6 = Reboot 
+
+GDM = Gnome Display Manager 
+
+rc = runtime configuration
+
+ACPI = Advanced Configuration and Power Interface
+
+X11 Windows was created by DEC and MIT in 1984
+
+DEC = Degitial Equipment 
+
+MIT = 
+
+KDR = K Desktop Enviroment 
+
+GNOME = GNU Object Model Enviroment
+
+kwin = K Window Manager 
+
+XFCE Desktop
+
+
+
+
+
+
+---------------Commands----------
+
+$cat /boot/grub/grob.conf 
+
+$grub-install /dev/sda 
+
+$runlevel 
+
+$init 1
+
+$telinit 
+
+$systemctl = Control the systemd system and service manager 
+
+
+
+#ls /etc/rc5.d
+
+# /etc/init.d/cron restart 
+
+
+---------------Anecdotes--------
+He got a job before by figuring out why his managers computer was not booting.
+
+If you put something on your resume, it's fair game for them to ask you about it during the interview.
+
+Bell Labs created Unix
+
+Novell bought Unix 
