@@ -1,0 +1,73 @@
+Chapter 14 Secuirty, troubleshooting and performance.
+PC Professor 
+Richard Medel
+Tuesday the 22nd of December 2026
+
+----------------------------------------------
+Securing the Local Computer
+Limiting Physical Access
+Limiting Access to the Operating System
+PAM = Pluggable Authentication Module
+LDAP = Lightweight Direcotry Access Protocol 
+RSA =
+OTP = One Time Password
+Providng Secure Root User Access
+LUKS = Linux Unified 
+GPG = GNU Privacy Guard 
+Limiting Client Access
+RADIUS = Remote Dial In User Service
+TACACS = Termianl Access Controlelr Access Control System Plus
+RDP = Remote Desktop Protocol = 3389 = run mstsc
+SMTP = Simple Main Transfer Protocol = TCP 25
+CVE = Common Vulnerabilites and Exposures
+CWE = Common Weakness Enumeration 
+
+OpenVAS = Open Vulnerabiliy Asessment  
+
+SIEM = Security Information and Event Managment 
+
+OOSIM = Open Source SIEM
+
+Fireewall = used to secure 
+
+Stateful packet filters 
+
+UFW 
+
+SELinux = Security Enhacned Linux
+
+Apparmor 
+
+troubleshooting Methodology 
+Installation => Configuring,securiy,documentation -> Monitoring =>Proactive maintenance -> Reactive Maintenance 
+
+----------command---------
+$PAM = Pluggable Authentication Modules for Linux
+$pam_tally2
+$failcheck 
+$klist
+$sudo 
+$visudo = edit the sudoers file 
+$cryptsetup 
+$nmap = Network exploration tool and security scanner.
+$iptables = administration tool for IPV4/IPV6 packet filtering and NAT
+$ipset = administration tool for IP sets 
+$ip6tables = administration tool for IPv4/Ipv6 packet filtering and NAt
+$selinux = Security-Enhacned Linux 
+
+
+---------extended commands----------
+$
+
+
+
+--------anecdotes-----------
+He really does not like the CISSP
+It's 5 day powerpoint memory
+At Defcon they have a hack the CISSP game.
+He puts CEH above the CompTIA Security+
+The system is only as good as how it was configured.
+
+---------labs to do------------
+14-1
+14-8
