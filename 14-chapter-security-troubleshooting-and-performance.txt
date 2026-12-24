@@ -55,11 +55,41 @@ $ipset = administration tool for IP sets
 $ip6tables = administration tool for IPv4/Ipv6 packet filtering and NAt
 $selinux = Security-Enhacned Linux 
 
+$sysstat = configuration file read by sa1(8) and sa2(8) shells scripts form the sysstat's set of tools.
+$mpstat = Report processors related statistics
+$iostat = report Central Processing Unit (CPU) Statistics and input/output statistics for devices and paritions.
+$pidstat = Report statistics for Linux taks.
+$sar = Collect, report, or save system activity infromation.
+$top = Display Linux Processes
+$free = Dsplay amount of free and used memory in the system
+$vmstat = Report virtual memory statistics 
+$uptime = Tell how long the system has been running
+$iotop = simple top-like I/O monitor 
+$ioping = simple disk I/O latency monitoring tool
+
+$ufw = Uncomplicated Firewall = Simpel command-line front end for Linxu firewall rules, common on Ubuntu (Fedora uses Firewalld by default)
+
+$systemctl = control the systemd sysetm and service manager
+
+PAM = Pluggable Authentication Modulese for Linux
+
+$sestatus = SELinux Status tool 
+
+$getsbool = get SELinux boolean value
+
+$httpd = Apcahe Hyperext Transfer Protocol Server 
+
 
 ---------extended commands----------
-$
+$sar -1 1 5 
+$sar -W 1 5 
+$mpstat 1 5 
+$iostat 1 5 
 
+firewall-cmd --get-default-zone 
+firewall-cmd --list-all
 
+vi /etc/pam.d/common-auth 
 
 --------anecdotes-----------
 He really does not like the CISSP
