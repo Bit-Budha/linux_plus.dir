@@ -1,0 +1,25 @@
+9:11 PM EST Wenesday the 23rd of December 2026
+PC Professor 
+Teacher:Ricahrd Medel
+Student/Me:Bit_Budha (Kegan Bastia)
+
+Peace, I'm going to catch up with the labs from this chapter that I missed.
+
+7-1
+7-2
+7-3
+7-4
+7-6
+
+-------root commands----------------
+$tr = translate or delete characters 
+$cat = concatenate files and print on the standard output 
+
+
+--------extended commands-----------
+$cat /etc/services
+$cat /etc/services | less 
+$cat /etc/services | grep NFS | tr F f | sort -r | tee file | wc -l
+$cat /etc/services | grep NFS | tr F f | sort ir | sed /udp/d | sed tcp/s/mount/MOUNT/g
+
+
